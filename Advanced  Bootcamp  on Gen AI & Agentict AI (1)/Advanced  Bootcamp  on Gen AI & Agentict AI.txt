@@ -1,0 +1,665 @@
+==============
+FSDS with Gen AI & Agentic AI @ 4:00 PM (IST) by Mr. Prakash Senapati From 15th December
+Webinar Link: https://zoom.us/j/81136844425
+Registration Link: https://us06web.zoom.us/webinar/register/WN_5BeZpVpuTTCCrmU7xARY4A
+==============
+
+Welcome to Naresh IT & Today onwards brand new batch will be starting 
+15th Dec 2025 -- next 5 months @ 4pm IST 
+if you are student, career gap, working profession they can learn this course
+
+- I will share course syllabus or course content 
+- everyday class session 
+- everyday recordin link 
+
+course you are joining -- 
+COURSE TITLE -- 
+FULL STACK DATASCIECE WITH GENERATIVE AI & AGENTIC AI 
+
+MAIN MODULE OF THE COURSE --
+
+many student has fear does programming langu key factor to become AI 
+	not 100% but yes python programming is required 
+
+2025 -- Finished
+
+2026 -- Job market will open from Jan - Aug
+	sept - dec ( less job calls)
+
+
+BFSI ( BANKING, FINANCE, SERVICE, INSURANCE) 
+these sector will die tomorrow 
+
+no not all that these domain are always live | capstone 
+
+fresher -- you don't have right guidance 
+so you guys keep joinging new new course 
+
+you not apply jobs -- very very very wrong 
+
+try to apply face intervier-- get job then start styding ( wise guy) 
+
+
+3-4days demo 
+demos are very importan to clear the fundamental doubts 
+
+if you are fresher please attend offline 
+	
+
+5-6month 
+time 4pm 
+mon - Friday 
+sat - test mock ai tool 
+
+math few concept is required 
+
+have you download course syllabus 
+
+course syllabus you will get it today 
+
+as you guys are joined in whats app group we will update the course today 
+so you need to download it 
+
+
+common sense to understand things
+presence of mind 
+active listenin in the class 
+consistency work 
+practiSE
+apply jobs even you get or get call 
+
+
+== 
+
+software engineer
+	client -- healthcare, banking, insurance, service 
+	any project -- clinical, fraud risk anlaysis 
+
+
+fresher -- this only course you need to learn 
+mid experience -- only course less code you jump to you 100% salary 
+experience-- might ai ( integrat to ai ) 
+leader -- only innovation technolog get the new client 
+
+============= 
+
+who ever joining for the 1st time I will review classes & I will take recording session. 
+day by day we are making machine to intelligent by writing some algorithms 
+
+the moment when internet stoped then all the jobs are gone 
+the course which you choose is unstoppable 
+
+
+
+IDE ( INTEGRATED DEVLOPMENT ENVIRONMENT)
+user write the code, give error and also debug the error 
+error - bugs  | fix the errors - debug
+
+c develop can use vs code
+java develop can use vs code
+.net developer can use vs code 
+ds also can use vs code 
+
+But you need to add some extension 
+
+1- AREPL for python
+2- autoDocstring - Python Docstring Generator
+3- Cline (agentic ai ide)
+4- Code runner
+5- Code snap
+6- GitHub copilot
+7- Jupyter 
+8- Markdown pdf | pdf viewer 
+9- Office viewer 
+10- Pylance
+11- Python extension pack
+12- Python 
+
+----
+Steps to test the code from vs code -->
+----
+1- download vs code software from google.com
+2- install vs code as per your os ( win, mac, Linux)
+3- extension ( install all the extension) -- 12 extension 
+4- cmd - check the path location ( search - type cmd - that is your root path - 
+		c:\user\Admin)
+5- google -- python - based onyour os -- please download -- python 
+6- vs code -- create new folder  -- crate file - save the file test.ipynb | test.py 
+7- .pdf - pdf | .doc -- word | . xlsx -- exlce 
+	.ipynb ( interactive python note book) extension to work python
+	.py ( python extension) 
+8- 
+
+.net & react 
+
+can you build 
+
+training instit vs company 
+
+full stack 
+	back end -- ml model, nlp, gen ai, agneni 
+	frontend -- streamlit, graddi, flask , fast api 
+===
+production server ( code prod server )
+===
+localhosde -- huggngface
+azur - store 
+aws -- there you can deploy 
+
+====  19th 
+We just learn how to install vs code 
+How to add some extension to it 
+
+today I will tell you how to work with anaconda
+
+=== today I want to show how to install anaconda 
+
+1- vs code -- COMPLETED 
+2- Anaconda application 
+3- google collab 
+
+
+
+1- course title 
+2- what are main module of the course
+3- scan the qr code to join whats app community 
+4- who can learn this course 
+5- about my introduction 
+6- who can learn this course
+7- knowledge graph 
+
+5-6 month == 5-6yr experience 
+Can you explain your latest project 
+
+generative ai -- ai generate code or text 
+		user copy the code and past in vs code 
+		app will be developed
+
+GitHub -- online repository where code, document can be stored 
+	if you store code, doc in system, if system will issue then all file will delate
+	the files will remain same 
+
+we will star classes from tomorrow 
+who ever joined newly I will take backup classes last 10 min 
+live == capstone 
+live == no end 
+domain endless domain -- banking, healthcare, , insurance, manufacute, construction, education 
+
+today I have finished the demo session 
+-- course content
+-- placement
+-- project
+-- salary range
+-- who can learn this program
+-- roadmap of the course
+-- course certification
+-- knowledge graph ( founda( python, stat, eda, linear, mat) - root 
+			ml -- ai -- gen ai -- agentic ai 
+-- laptop configuration 
+-- today we have finished all the demo 
+
+--- regarding non technical question please discuss with mr.areef 
+== how  I upload the notes to you 
+
+
+=== Demo session completed today 
+== I will take the backup classes 10min 
+
+open source = free to use 
+every organization same application compay will pay and you guys will use that credential 
+
+1- Data exploration & transformation 
+	numpy, pandas
+
+2- Visualization
+	matplotlib, seaborn, plotly 
+
+3- AI & ml predictive model 
+	sklearn, tensorflow, keras, OpenCV, yolo, xgboost, lgbm, pytorch
+
+4- Gen AI , LLM & prompt engineering
+	Langhchain, Langgraph, Langsmith
+
+5- Agentic AI
+	crew ai, smolagent, n8n, phidata
+
+steps to download anaconda
+	-- google - anaconda -- registered your gmail - download the software 
+
+minimus space required to instll the software is 5.2 gb ( do not change any other drive) 
+lets install to only c-drive n finish 
+start -- anaconda folder will be created 
+	anaconda navigator
+	jupyter notebook
+	spyder
+	anaconda prompt 
+	anaconda powershell 
+
+when you click the kernel will open - backend 
+syntax error -- any error happened by user side or developer those error 
+Number also called as integer (int) 
+Text called as string (str) 
+	any programming language string will be mention as '' | "" | ''' '''
+one line comment -- '' & "  " 
+multi line comment -- '''  ''' 
+
+ARITHMETIC OPERATOR -- + - * / // 
+
+python programming language function ends() 
+
+
+if you want print multiple output then we will print() 
+if you use only 1 ouput print is not required 
+
+
+
+18yr exper ( mnc) 
+13+ exper in traing , corporate , international 
+career gap -- you only make career gap 
+what gap happened 
+java, c, oracle -- old player in (50yr back)
+ds, -- 6-7yr back 
+gen ai -- 2yr back
+agentic ai -- 1yr back 
+java, .net -- layoff 
+from 4th month onward please start apply job 
+ 
+=== Monday -- new student will join -- 20min (python programming) 
+Datasciece, AI -- cloud in 1mon
+Cloud Very hard to ds , ai, -- little 
+
+1- vs code installation proper 
+2- anaconda 
+	jupyter 
+	spyder 
+===== 22nd
+
+20min for the demo 
+Today is the 1st day we will python towards ds, ml, ai, geni, agentic ai 
+joined for the 1st time i will take the classes 
+main course we are staring from today 
+roadmap -->
+	1- demo backup classes 
+	2- python (basic python, advaned python , oops python)
+   3 - stats
+   sql 
+	4- eda 
+	5- ml 
+	6- mlops
+	7- cicd pipeline
+	8- ai (nlp) 
+   9- dl 
+10- nn
+11 - computer vision
+12- yolo model 
+13- generative ai 
+		gans, clip 
+14- llm model 
+15- prompt engineer 
+16- agentic ai 
+17- tableau
+18- powerbi 
+19- resume prepare
+20 -- nareshi placement test 
+21-- you will invite for interview call 
+==== 
+why we need to python 
+====
+python is very easy progrmmin to lanuge to build ml, ai, gen ai, agentic AI
+.NET -- agentic ai 
+sql -- query langugae you stroe the data in datbase 
+python you can visualzie 
+python -- integrate to cloud, database, scripting, ml, ai, 
+					gen ai, agentic ai 
+python is the best & easiest programming language to build (fsds, gen ai, agentic ai) 
+how much coding i need to learn to complete or get job in fsds, genai, agentic ai	
+	50-60% coding ( genai, agenti ai) 
+use python to build ml prediction , computer vision, object detection, voice assistance 
+class begins today 
+		
+5-6months 
+4pm - 5:30pm ist
+offline model & online model 
+visit hyder nareshi new campus
+not college ? industry program training 
+18yr in architecute?
+i will gude how to be ? get job survised in the company 
+today onward i wnat every one to create github account 
+folder in online 
+please watch it -- maint 6months life time 
+us, uk, out of india -- every they will view your git account 
+github -- you must have mention in you top of the resume 
+project daily basis you need git account 
+85-90% has no expertise in python 
+----
+Task assigned to 4pm batch learners -->
+----
+ vs code with extension ( to code, to build project)
+2- Anaconda python ( to code , to build project)
+3- Github creation ( code can share & show to company)
+4- Linkedin 	( professial account to show you expertise to the world) 
+===
+1- course title 
+2- what are main module of the course
+3- scan the qr code to join whats app community 
+4- who can learn this course 
+5- about my introduction 
+6- who can learn this course
+7- knowledge graph 
+
+5-6 month == 5-6yr experience 
+Can you explain your latest project 
+
+generative ai -- ai generate code or text 
+		user copy the code and past in vs code 
+		app will be developed
+
+GitHub -- online repository where code, document can be stored 
+	if you store code, doc in system, if system will issue then all file will delate
+	the files will remain same 
+
+we will star classes from tomorrow 
+who ever joined newly I will take backup classes last 10 min 
+live == capstone 
+live == no end 
+domain endless domain -- banking, healthcare, , insurance, manufacute, construction, education 
+
+Today I have finished the demo session 
+-- course content
+-- placement
+-- project
+-- salary range
+-- who can learn this program
+-- roadmap of the course
+-- course certification
+-- knowledge graph ( founda( python, stat, eda, linear, mat) - root 
+			ml -- ai -- gen ai -- agentic ai 
+-- laptop configuration 
+-- today we have finished all the demo 
+== regarding non technical question please discuss with mr.areef 
+== how  I upload the notes to you 
+=== Demo session completed today 
+== I will take the backup classes 10min 
+
+open source = free to use 
+every organization same application compay will pay and you guys will use that credential 
+
+1- Data exploration & transformation 
+	numpy, pandas
+
+2- Visualization
+	matplotlib, seaborn, plotly 
+
+3- AI & ml predictive model 
+	sklearn, tensorflow, keras, OpenCV, yolo, xgboost, lgbm, pytorch
+
+4- Gen AI , LLM & prompt engineering
+	Langhchain, Langgraph, Langsmith
+
+5- Agentic AI
+	crew ai, smolagent, n8n, phidata
+
+steps to download anaconda
+	-- google - anaconda -- registered your gmail - download the software 
+
+minimus space required to instll the software is 5.2 gb ( do not change any other drive) 
+lets install to only c-drive n finish 
+start -- anaconda folder will be created 
+	anaconda navigator
+	jupyter notebook
+	spyder
+	anaconda prompt 
+	anaconda powershell 
+
+when you click the kernel will open - backend 
+syntax error -- any error happened by user side or developer those error 
+Number also called as integer (int) 
+Text called as string (str) 
+	any programming language string will be mention as '' | "" | ''' '''
+one line comment -- '' & "  " 
+multi line comment -- '''  ''' 
+
+ARITHMETIC OPERATOR -- + - * / // 
+
+python programming language function ends() 
+if you want print multiple output then we will print() 
+if you use only 1 ouput print is not required 
+18yr exper ( mnc) 
+13+ exper in traing , corporate , international 
+career gap -- you only make career gap 
+what gap happened 
+java, c, oracle -- old player in (50yr back)
+ds, -- 6-7yr back 
+gen ai -- 2yr back
+agentic ai -- 1yr back 
+java, .net -- layoff 
+from 4th month onward please start apply job 
+=== Monday -- new student will join -- 20min (python programming) 
+
+====23rd
+
+1- python intoduction 
+2- python variable 
+3- revise the demo 
+4- i shared the document 
+
+- python is dynamic programing language 
+- python is platform independent 
+	you can write one code ( same code mac, windows, linux ) 
+- python is opensource 
+- every programing langue has pros & cons 
+		python cannot used in mobile application 
+- Datascience -- anaconda python 
+- 	python 1, python 2, python 3
+		python 3.10, 3.12
+- today i will shsare the software installation please do that complete the task 
+- python IDE ( integrated development environment) 
+	user write the code, machine understand the code , gives the error ( bug) , debug the error ( fix the error) 
+- 	interpreter vs compiler 
+	interpreter -- run or execute the code line by line 
+	compilier -- run or executure the whole code at once is called compiler 
+	
+- ide -- vs code, jupyter, spyder , 
+
+1-- in the world every body has name 
+
+python also has name that name is called variable or identifier or object 
+
+SYNTAX OF VARIABEL -->
+---
+variable  = value 
+a = 5 | a is variable 5 is value 
+
+---
+Rules & regulation to define python variable -->
+---
+1- python variable doesnot starte with digit but it end with number 
+2- variable case sensitive 
+3- special characters are not allowed 
+4- only _ is allowed 
+5- keyword or reserves words are not define as varible 
+['False', 
+ 'None',
+ 'True',
+ 'and',
+ 'as',
+ 'assert',
+ 'async',
+ 'await',
+ 'break',
+ 'class',
+ 'continue',
+ 'def',
+ 'del',
+ 'elif',
+ 'else',
+ 'except',
+ 'finally',
+ 'for',
+ 'from',
+ 'global',
+ 'if',
+ 'import',
+ 'in',
+ 'is',
+ 'lambda',
+ 'nonlocal',
+ 'not',
+ 'or',
+ 'pass',
+ 'raise',
+ 'return',
+ 'try',
+ 'while',
+ 'with',
+ 'yield']
+
+in any programming language java, c, pyton has some setup keyword
+if you understnad all the keyowrds then python will be completed 
+		
+		
+variable| object | identifier  = value 
+technically value also we called as dataype 
+
+a = 5 ( 5 is int datatype)
+b = 5.5 
+var = val 
+varaible we are completed 
+
+Value also we called datatype 
+1- integer
+2- float
+3- bool
+4- complex 
+5- string 
+values are different then addres also different
+agentic 2025 
+the one who take your interview he also new 
+good chance to learn xploore the job market 
+
+working profession -- best time change your experience toward gena, switch job with ai 100% salary hike 
+
+1- python introducion we are completed 
+2- python variable we are completed 
+3- ide , interpreter , compiler 
+4- function -- fun ends with () 
+5- functoin with argument 
+6- function without argument 
+
+car ===== variabel 
+cars()  === fun 
+
+german_cars('audi', 'bmw')  
+asian_cars('tata', 'toyota','mahindra')
+cars()
+chatgpt(245mi)  -- large language model  
+
+=== 24th 
+
+before python datatypes -->
+--
+int - value with out decimal 
+float - value with decimal 
+complex 
+bool 
+string 
+
+=== 
+
+in float i wanted to introduce e -- exponential 
+BOOL
+
+do not use print when you dont multiple lines  
+if you have multiple statment then you can go for print() 
+
+
+complex datatype -->
+
+10 + 20j 
+10- real part 
+20- imaginary part 
+j - squre root of -1 
+
+in other programming language java, c, -- they dont have complex datatype 
+complex datatype can found only -- python 
+complex used some nasa, -- to build some math application 
+
+INT, FLOAT, BOOL, COMPLEX 
+
+STRING 
+
+text we called as string 
+
+do not think is college please it live classes where i will bunch of 
+
+4yr -- 5month 
+experience -- 6 month -- 6yr expertiese you can work in company 
+
+string alwas define with '' || "" || ''' '''
+use ' ' & "" when you have only 1 line or 1 statment 
+use ''' ''' -- when you have paragraph , song lyrics, youtube, 
+
+---
+string indexing --> python index begins with 0 
+---
+1- forward indexing --> start from left to right ( forward indexing starting from 0 
+2- backward indexing --> start from right to leff ( backward indexing start from -1 
+
+
+
+
+
+
+
+active listening model 
+everyday 2hr to practic daily codeing 
+everyday 1hr for revise ( talk to the brain) 
+typing speed 
+
+
+
+
+
+
+
+
+
+
+
+^^^^^^^^^^ ONLINE MENTOR ==>
+Data science mentor link-1: 
+	https://zoom.us/j/82068816627?pwd=3BYepgjDCqbkroxauQGo2T4gr9f7Fn.1
+
+Data Science link-2
+	https://zoom.us/j/86433658207?pwd=7abh6fYZ1McPZsguCNgEaONRoKKY7Y.1
+Password - 112233
+
+OFFLINE METOR (3rd Floor) 
+========================
+📂Drive Link: 
+https://drive.google.com/drive/u/0/folders/18jHbEiaw6SSBZEuKmioWqM1bjV0no0Y7
+
+📂Whats app community group@4pm
+https://chat.whatsapp.com/LVJm56fQHnSDpIxeA5D0aD
+
+============= ADMIN DETAILS
+Online Admin -- +91 9154861173 Mr.Areef sir 
+Offline Admin -- Mr. Bheem sir.
+==== 4PM Batch Recording
+
+Day-1 https://youtu.be/2XrwAc9TErw
+Day-2 https://youtu.be/RdGQ8tAJVvI
+Day-3 https://youtu.be/NBe555Qr4KQ
+Day-4 https://youtu.be/dU1DI05bu68
+Day-5 https://youtu.be/iNKMKawe6l0
+Day-6 https://youtu.be/oJdBKjqpY8k
+Day-7 https://youtu.be/Q6-FGTXol1Q
+
+
+Course Content:
+https://drive.google.com/file/d/1ThjfPAbqECI8wTnFLUvqpAHQfd_lbXp6/view?usp=drive_link
+
+
+
+
+
